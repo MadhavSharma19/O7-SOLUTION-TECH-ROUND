@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="sec1">
+        <h1 style="align-items: center;">WELCOME TO CHAUHAN STATIONARY</h1>
+        <p>
+            <label for="items">
+                SELECT FROM THE FOLLOWING ITEMS:
+            </label>
+            <select name="item" id="s1">
+                <option value="nl">-select item-</option>
+                <option value="PEN">PEN ₹10</option>
+                <option value="NB">NOTEBOOK ₹50</option>
+                <option value="STEP">STAPLER ₹120</option>
+                <option value="MARK">MARKER ₹30</option>
+            </select>
+            <label for="selc_ val"></label>
+        </p>
+    </section>
+
+
+
+
+
+    <section class="sec2">
+        <h1>PRINTOUTS</h1>
+        <label for="numofpages">ENTER NUMBER OF PAGES:</label>
+        
+            <input id="pageunit" type="text" >
+        
+        <select name="printType" id="ptype">
+            <option value="black">Black and white (5 rupees/page)</option>
+            <option value="color">Coloured (10 rupees/page)</option>    
+        </select>
+        <label for="urgent">Urgently needed</label>
+        
+            <input type="checkbox">
+
+        
+        
+    </section>
+    
+
+
+
+
+
+
+    <section class="sec3">
+        <h1>COMBINED CALCULATION AND TAX</h1>
+        <div class="codt">
+            <p class="stat_cost">
+                <label for="tol_stat">Toatal stationary cost: </label>
+                
+            </p>
+            <p class="print_cost">
+                <label for="tol_printtyyt">Toatal Printing cost: </label>
+            </p>
+            <p class="tax">
+                <label for="tax">TAX(10%):</label>
+            </p>
+            <p class="DILIVARY">
+                <label for="DILIVARY">FIXED DILIVARY CHARGES(50 RUPEES):</label>
+            </p>
+
+
+        </div>
+        <div class="grand_total">
+            <label for="GRAND-TOL">THE GRAND TOTAL: </label>
+        </div>
+        
+    </section>
+
+
+    <section class="sec4">
+        <h1>ORDER SUMMARY/INVOICE</h1>
+        <label for="customer_name">CUSTOMER name:</label>
+        <label for="order_date">ORDER DATE :</label>
+        <div class="table_bill" style="background-color: skyblue;">
+            <table>
+            <tr >
+                <th>Stationary items</th>
+                <th>Printing items</th>
+                <th>cost</th>
+            </tr>
+            </table>
+        </div>
+    </section>
+
+   <script src="script.js"></script>
+
+
+
+
+
+</body>
+</html>
